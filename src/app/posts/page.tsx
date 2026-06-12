@@ -30,7 +30,7 @@ export default async function PostsPage({ searchParams }: PostsPageProps) {
   );
 
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-9 px-6 py-9 sm:px-8 lg:py-12">
+    <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col gap-9 px-6 py-9 sm:px-8 lg:px-12 lg:py-12">
       <header className="space-y-4">
         <p className="text-accent text-[0.64rem] font-semibold tracking-[0.22em] uppercase">
           Archive

@@ -48,8 +48,8 @@ export default async function PostPage({ params }: PostPageProps) {
 
   return (
     <main className="mx-auto grid w-full max-w-7xl gap-9 px-6 py-9 sm:px-8 lg:grid-cols-[minmax(0,1fr)_260px] lg:px-12 lg:py-12">
-      <div className="space-y-10">
-        <article className="border-border bg-surface rounded-[2rem] border p-6 shadow-[0_24px_80px_rgba(78,49,26,0.08)] sm:p-8 lg:p-10">
+      <div className="min-w-0 space-y-10">
+        <article className="border-border bg-surface min-w-0 rounded-[2rem] border p-6 shadow-[0_24px_80px_rgba(78,49,26,0.08)] sm:p-8 lg:p-10">
           <header className="border-border border-b pb-8">
           <div className="text-muted flex flex-wrap items-center gap-3 text-[0.78rem]">
             <time dateTime={post.metadata.date}>{post.metadata.dateLabel}</time>
@@ -77,7 +77,7 @@ export default async function PostPage({ params }: PostPageProps) {
           </div>
           </header>
 
-          <div className="prose prose-stone mt-9 max-w-none text-[0.92rem] leading-7">
+          <div className="prose prose-stone mt-9 min-w-0 max-w-none text-[0.92rem] leading-7">
             {post.content}
           </div>
         </article>

@@ -91,6 +91,7 @@ a {
   --tw-prose-th-borders: var(--border);
   --tw-prose-td-borders: var(--border);
   font-size: 0.92rem;
+  overflow-wrap: break-word;
 }
 
 .prose :where(h1, h2, h3, h4) {
@@ -113,15 +114,40 @@ a {
   line-height: 1.9;
 }
 
+.prose :where(a, code) {
+  overflow-wrap: anywhere;
+}
+
 .prose :where(code)::before,
 .prose :where(code)::after {
   content: none;
+}
+
+.prose :where(figure[data-rehype-pretty-code-figure]) {
+  margin-inline: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.prose :where(figure[data-rehype-pretty-code-figure] pre) {
+  min-width: max-content;
 }
 
 .prose :where(pre) {
   border: 1px solid var(--border);
   border-radius: 1rem;
   box-shadow: 0 20px 60px rgba(78, 49, 26, 0.08);
+}
+
+.prose :where(table) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.prose :where(img, video, iframe, svg) {
+  max-width: 100%;
+  height: auto;
 }
 
 .prose :where(blockquote) {

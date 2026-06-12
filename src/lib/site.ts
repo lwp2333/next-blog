@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Wei's Field Notes",
+  name: "五边形的男人",
   headline: "把写作、项目和思考整理成可持续发布的个人博客。",
   description:
     "一个使用 Next.js App Router 和 MDX 搭建的个人博客骨架，支持文章页、标签聚合、RSS 与 sitemap。",
-  author: "Wei",
+  author: "Lwp2333",
   navigation: [
     { href: "/", label: "首页" },
     { href: "/posts", label: "文章" },

@@ -10,7 +10,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[rgba(33,26,22,0.08)] bg-[rgba(251,245,238,0.84)] backdrop-blur-xl">
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-6 py-3.5 sm:px-8 lg:px-12">
+      <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-6 py-3 sm:px-8 lg:px-12">
         <Link href="/" className="min-w-0">
           <p className="text-accent text-[0.62rem] font-semibold tracking-[0.22em] uppercase">
             {siteConfig.author}
@@ -32,7 +32,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "rounded-full px-3.5 py-1.5 font-medium",
+                  "rounded-full px-3 py-1.5 font-medium",
                   isActive
                     ? "bg-[#211a16] text-[#f8efe4]"
                     : "text-muted hover:bg-white/70 hover:text-foreground",
