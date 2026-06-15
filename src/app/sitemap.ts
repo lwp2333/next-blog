@@ -16,6 +16,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(),
     },
     {
+      url: `${siteUrl}/plog`,
+      lastModified: new Date(),
+    },
+    {
       url: `${siteUrl}/tags`,
       lastModified: new Date(),
     },

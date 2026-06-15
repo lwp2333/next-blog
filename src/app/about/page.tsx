@@ -27,7 +27,7 @@ export default function AboutPage() {
           <h2 className="text-foreground font-serif text-[1.2rem] tracking-[-0.015em] sm:text-[1.3rem]">
             我会在这里写什么
           </h2>
-          <div className="mt-6 space-y-4 text-[0.88rem] leading-7 text-muted sm:text-[0.92rem]">
+          <div className="text-muted mt-6 space-y-4 text-[0.88rem] leading-7 sm:text-[0.92rem]">
             {siteConfig.about.focus.map((item) => (
               <p key={item}>{item}</p>
             ))}
@@ -38,16 +38,22 @@ export default function AboutPage() {
           <p className="text-accent text-[0.64rem] font-semibold tracking-[0.18em] uppercase">
             Start Here
           </p>
-          <div className="mt-4 space-y-4 text-[0.84rem] leading-7 text-muted">
+          <div className="text-muted mt-4 space-y-4 text-[0.84rem] leading-7">
             <p>如果你第一次来这里，建议先从文章归档或标签页开始浏览。</p>
             <p>这样更容易理解我现在关注的问题域，以及每类文章之间的关联。</p>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/posts" className="bg-accent rounded-full px-5 py-2.5 text-[0.84rem] font-medium text-white hover:bg-[#9e4e1f]">
+            <Link
+              href="/posts"
+              className="bg-accent rounded-full px-5 py-2.5 text-[0.84rem] font-medium text-white hover:bg-[#9e4e1f]"
+            >
               浏览文章
             </Link>
-            <Link href="/tags" className="border-border text-foreground hover:border-accent hover:text-accent rounded-full border bg-white/70 px-5 py-2.5 text-[0.84rem] font-medium">
+            <Link
+              href="/tags"
+              className="border-border text-foreground hover:border-accent hover:text-accent rounded-full border bg-white/70 px-5 py-2.5 text-[0.84rem] font-medium"
+            >
               查看标签
             </Link>
           </div>

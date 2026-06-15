@@ -35,11 +35,18 @@ export function PaginationControls({
   const pages = Array.from({ length: totalPages }, (_, index) => index + 1);
 
   return (
-    <nav className="flex flex-wrap items-center justify-center gap-2" aria-label="Pagination">
+    <nav
+      className="flex flex-wrap items-center justify-center gap-2"
+      aria-label="Pagination"
+    >
       <Link
         href={buildHref(basePath, currentPage - 1, query)}
         aria-disabled={currentPage === 1}
-        className={currentPage === 1 ? "pointer-events-none rounded-full border border-border px-4 py-2 text-[0.82rem] text-muted opacity-45" : "rounded-full border border-border bg-white/70 px-4 py-2 text-[0.82rem] text-foreground hover:border-accent hover:text-accent"}
+        className={
+          currentPage === 1
+            ? "border-border text-muted pointer-events-none rounded-full border px-4 py-2 text-[0.82rem] opacity-45"
+            : "border-border text-foreground hover:border-accent hover:text-accent rounded-full border bg-white/70 px-4 py-2 text-[0.82rem]"
+        }
       >
         上一页
       </Link>
@@ -49,7 +56,11 @@ export function PaginationControls({
           key={page}
           href={buildHref(basePath, page, query)}
           aria-current={page === currentPage ? "page" : undefined}
-          className={page === currentPage ? "rounded-full bg-[#211a16] px-4 py-2 text-[0.82rem] font-medium text-[#f8efe4]" : "rounded-full border border-border bg-white/70 px-4 py-2 text-[0.82rem] text-foreground hover:border-accent hover:text-accent"}
+          className={
+            page === currentPage
+              ? "rounded-full bg-[#211a16] px-4 py-2 text-[0.82rem] font-medium text-[#f8efe4]"
+              : "border-border text-foreground hover:border-accent hover:text-accent rounded-full border bg-white/70 px-4 py-2 text-[0.82rem]"
+          }
         >
           {page}
         </Link>
@@ -58,7 +69,11 @@ export function PaginationControls({
       <Link
         href={buildHref(basePath, currentPage + 1, query)}
         aria-disabled={currentPage === totalPages}
-        className={currentPage === totalPages ? "pointer-events-none rounded-full border border-border px-4 py-2 text-[0.82rem] text-muted opacity-45" : "rounded-full border border-border bg-white/70 px-4 py-2 text-[0.82rem] text-foreground hover:border-accent hover:text-accent"}
+        className={
+          currentPage === totalPages
+            ? "border-border text-muted pointer-events-none rounded-full border px-4 py-2 text-[0.82rem] opacity-45"
+            : "border-border text-foreground hover:border-accent hover:text-accent rounded-full border bg-white/70 px-4 py-2 text-[0.82rem]"
+        }
       >
         下一页
       </Link>

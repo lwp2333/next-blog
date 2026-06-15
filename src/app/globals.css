@@ -161,3 +161,25 @@ a {
 .prose :where(a:hover) {
   color: color-mix(in srgb, var(--accent) 86%, black);
 }
+
+.plog-detail-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(111, 98, 87, 0.42) transparent;
+}
+
+.plog-detail-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.plog-detail-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.plog-detail-scroll::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(111, 98, 87, 0.42);
+}
+
+.plog-detail-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(111, 98, 87, 0.58);
+}

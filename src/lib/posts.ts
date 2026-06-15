@@ -98,29 +98,27 @@ function createHeadingId(text: string, counts: Map<string, number>) {
 function extractTableOfContents(source: string): TableOfContentsItem[] {
   const headingCounts = new Map<string, number>();
 
-  return source
-    .split("\n")
-    .flatMap((line) => {
-      const match = /^(##|###)\s+(.+)$/.exec(line.trim());
+  return source.split("\n").flatMap((line) => {
+    const match = /^(##|###)\s+(.+)$/.exec(line.trim());
 
-      if (!match) {
-        return [];
-      }
+    if (!match) {
+      return [];
+    }
 
-      const text = normalizeHeadingText(match[2]);
+    const text = normalizeHeadingText(match[2]);
 
-      if (!text) {
-        return [];
-      }
+    if (!text) {
+      return [];
+    }
 
-      return [
-        {
-          id: createHeadingId(text, headingCounts),
-          text,
-          level: match[1].length as 2 | 3,
-        },
-      ];
-    });
+    return [
+      {
+        id: createHeadingId(text, headingCounts),
+        text,
+        level: match[1].length as 2 | 3,
+      },
+    ];
+  });
 }
 
 function toPostSummary(slug: string, source: string) {
@@ -270,7 +268,11 @@ export function filterPosts(posts: PostSummary[], query: string) {
   });
 }
 
-export function paginatePosts(posts: PostSummary[], page: number, pageSize: number) {
+export function paginatePosts(
+  posts: PostSummary[],
+  page: number,
+  pageSize: number,
+) {
   const totalItems = posts.length;
   const totalPages = Math.max(1, Math.ceil(totalItems / pageSize));
   const currentPage = Math.min(Math.max(page, 1), totalPages);

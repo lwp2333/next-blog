@@ -21,22 +21,33 @@ export function SiteFooter() {
 
         <div className="grid gap-6 sm:grid-cols-2">
           <div>
-            <p className="text-foreground text-[0.84rem] font-semibold">站内入口</p>
+            <p className="text-foreground text-[0.84rem] font-semibold">
+              站内入口
+            </p>
             <div className="mt-3 flex flex-col gap-2 text-[0.82rem]">
               {siteConfig.navigation.map((item) => (
-                <Link key={item.href} href={item.href} className="text-muted hover:text-accent">
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="text-muted hover:text-accent"
+                >
                   {item.label}
                 </Link>
               ))}
             </div>
           </div>
           <div>
-            <p className="text-foreground text-[0.84rem] font-semibold">订阅与索引</p>
+            <p className="text-foreground text-[0.84rem] font-semibold">
+              订阅与索引
+            </p>
             <div className="mt-3 flex flex-col gap-2 text-[0.82rem]">
               <Link href="/rss.xml" className="text-muted hover:text-accent">
                 RSS Feed
               </Link>
-              <Link href="/sitemap.xml" className="text-muted hover:text-accent">
+              <Link
+                href="/sitemap.xml"
+                className="text-muted hover:text-accent"
+              >
                 Sitemap
               </Link>
               <a href={getSiteUrl()} className="text-muted hover:text-accent">

@@ -7,6 +7,7 @@ export const siteConfig = {
   navigation: [
     { href: "/", label: "首页" },
     { href: "/posts", label: "文章" },
+    { href: "/plog", label: "Plog" },
     { href: "/tags", label: "标签" },
     { href: "/about", label: "关于" },
   ],
@@ -23,7 +24,6 @@ export const siteConfig = {
 
 export function getSiteUrl() {
   return (
-    process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-    "https://ikun.js.cn"
+    process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://ikun.js.cn"
   );
 }

@@ -1,0 +1,28 @@
+{
+  "slug": "your-video-plog-slug",
+  "title": "Your video plog title",
+  "summary": "A short summary for the card list, suitable for a video-based plog.",
+  "location": "City / Location",
+  "publishedAt": "2026-06-15",
+  "tags": ["video", "tag-two"],
+  "details": [
+    "First detail paragraph shown in the dialog.",
+    "Second detail paragraph shown in the dialog."
+  ],
+  "media": [
+    {
+      "src": "/plog/video.mp4",
+      "alt": "Describe the video content.",
+      "width": 1080,
+      "height": 1440,
+      "caption": "Caption shown on the card and in the dialog when this video is active."
+    },
+    {
+      "src": "/plog/video.mp4",
+      "alt": "Describe the supporting image content.",
+      "width": 1200,
+      "height": 900,
+      "caption": "Optional supporting image caption for the same plog entry."
+    }
+  ]
+}

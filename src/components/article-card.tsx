@@ -20,7 +20,9 @@ export function ArticleCard({ post }: ArticleCardProps) {
             {post.title}
           </Link>
         </h3>
-        <p className="text-muted text-[0.86rem] leading-7">{post.description}</p>
+        <p className="text-muted text-[0.86rem] leading-7">
+          {post.description}
+        </p>
       </div>
 
       <div className="mt-6 flex flex-wrap gap-2">

@@ -44,9 +44,15 @@ export default async function PostsPage({ searchParams }: PostsPageProps) {
       </header>
 
       <section className="border-border bg-surface rounded-[1.75rem] border p-5 shadow-[0_18px_55px_rgba(78,49,26,0.06)] sm:p-6">
-        <form action="/posts" method="get" className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <form
+          action="/posts"
+          method="get"
+          className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between"
+        >
           <div>
-            <p className="text-foreground text-[0.92rem] font-semibold">搜索文章</p>
+            <p className="text-foreground text-[0.92rem] font-semibold">
+              搜索文章
+            </p>
             <p className="text-muted mt-1 text-[0.82rem] leading-6">
               你可以按标题、摘要或标签筛选文章。
             </p>
@@ -57,7 +63,7 @@ export default async function PostsPage({ searchParams }: PostsPageProps) {
               name="q"
               defaultValue={query}
               placeholder="例如：MDX、Workflow、Next.js"
-              className="border-border focus:border-accent w-full rounded-full border bg-white/80 px-4 py-2.5 text-[0.84rem] text-foreground outline-none"
+              className="border-border focus:border-accent text-foreground w-full rounded-full border bg-white/80 px-4 py-2.5 text-[0.84rem] outline-none"
             />
             <button
               type="submit"

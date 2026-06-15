@@ -1,0 +1,28 @@
+{
+  "slug": "your-plog-slug",
+  "title": "Your plog title",
+  "summary": "A short summary for the card list.",
+  "location": "City / Location",
+  "publishedAt": "2026-06-15",
+  "tags": ["tag-one", "tag-two"],
+  "details": [
+    "First detail paragraph shown in the dialog.",
+    "Second detail paragraph shown in the dialog."
+  ],
+  "media": [
+    {
+      "src": "/plog/your-image-1.jpg",
+      "alt": "Describe the image content.",
+      "width": 1200,
+      "height": 1600,
+      "caption": "Caption shown on the card and in the dialog."
+    },
+    {
+      "src": "/plog/your-image-2.jpg",
+      "alt": "Describe the second image content.",
+      "width": 1200,
+      "height": 900,
+      "caption": "Optional second caption for the gallery."
+    }
+  ]
+}

@@ -25,7 +25,8 @@ export function SiteHeader() {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
-                : pathname === item.href || pathname.startsWith(`${item.href}/`);
+                : pathname === item.href ||
+                  pathname.startsWith(`${item.href}/`);
 
             return (
               <Link
@@ -35,7 +36,7 @@ export function SiteHeader() {
                   "rounded-full px-3 py-1.5 font-medium",
                   isActive
                     ? "bg-[#211a16] text-[#f8efe4]"
-                    : "text-muted hover:bg-white/70 hover:text-foreground",
+                    : "text-muted hover:text-foreground hover:bg-white/70",
                 )}
               >
                 {item.label}
